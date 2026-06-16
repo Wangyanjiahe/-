@@ -1,0 +1,12 @@
+{
+  "name": "campus-seed-generator",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "gen": "node generate.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3"
+  }
+}

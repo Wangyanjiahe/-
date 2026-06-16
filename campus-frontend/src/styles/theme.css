@@ -1,0 +1,275 @@
+/* 联通品牌主题色覆盖 Element Plus CSS 变量 */
+:root {
+  /* 主色：联通红 */
+  --el-color-primary: #E5202E;
+  --el-color-primary-light-3: #ED626C;
+  --el-color-primary-light-5: #F28F96;
+  --el-color-primary-light-7: #F7BCC0;
+  --el-color-primary-light-8: #FAD2D5;
+  --el-color-primary-light-9: #FCE9EA;
+  --el-color-primary-dark-2: #B71A25;
+
+  /* 成功色 */
+  --el-color-success: #52C41A;
+  --el-color-success-light-3: #85D65C;
+  --el-color-success-light-5: #A9E085;
+  --el-color-success-light-7: #CCEDB7;
+  --el-color-success-light-8: #DDF3CF;
+  --el-color-success-light-9: #EEF9E8;
+  --el-color-success-dark-2: #429D15;
+
+  /* 品牌自定义变量 */
+  --brand-primary: #E5202E;
+  --brand-dark: #1A1A2E;
+  --brand-dark-2: #16213E;
+  --brand-success: #52C41A;
+
+  /* 阴影层级系统 */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.06), 0 1px 2px rgba(0, 0, 0, 0.04);
+  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.08), 0 2px 6px rgba(0, 0, 0, 0.04);
+  --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.12), 0 4px 12px rgba(0, 0, 0, 0.06);
+  --shadow-hover: 0 12px 36px rgba(0, 0, 0, 0.14), 0 4px 16px rgba(0, 0, 0, 0.08);
+
+  /* 圆角系统 */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --card-radius: 12px;
+  --card-shadow: var(--shadow-md);
+
+  /* 过渡 */
+  --transition-fast: 0.15s ease;
+  --transition-base: 0.25s ease;
+}
+
+/* ===== 按钮优化 ===== */
+.el-button--primary {
+  --el-button-hover-bg-color: #ED626C;
+  --el-button-hover-border-color: #ED626C;
+  --el-button-active-bg-color: #B71A25;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+  transition: all var(--transition-fast) !important;
+}
+.el-button--primary:not(.is-disabled):hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(229, 32, 46, 0.35);
+}
+.el-button--primary:not(.is-disabled):active {
+  transform: translateY(0);
+}
+.el-button {
+  transition: all var(--transition-fast) !important;
+  border-radius: var(--radius-sm) !important;
+}
+
+/* ===== 选中文字 ===== */
+::selection {
+  background: var(--brand-primary);
+  color: #fff;
+}
+
+/* ===== 卡片：圆角、阴影、悬浮提升 ===== */
+.el-card {
+  border-radius: var(--card-radius) !important;
+  box-shadow: var(--card-shadow) !important;
+  border: none !important;
+  transition: box-shadow var(--transition-base), transform var(--transition-base);
+}
+.el-card:hover {
+  box-shadow: var(--shadow-hover) !important;
+}
+.el-card__header {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05) !important;
+  padding: 16px 20px !important;
+  font-weight: 600;
+}
+
+/* ===== 表格优化 ===== */
+.el-table {
+  --el-table-header-bg-color: #F8FAFC;
+  --el-table-header-text-color: #1A1A2E;
+  --el-table-row-hover-bg-color: #FEF0F1;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+.el-table th.el-table__cell {
+  font-weight: 600;
+  font-size: 13px;
+  letter-spacing: 0.3px;
+}
+.el-table td.el-table__cell {
+  font-size: 13px;
+}
+.el-table--striped .el-table__body tr.el-table__row--striped td.el-table__cell {
+  background: #FAFBFC;
+}
+.el-table__body tr {
+  transition: background-color var(--transition-fast);
+}
+
+/* ===== 输入框优化 ===== */
+.el-input__wrapper {
+  border-radius: var(--radius-sm) !important;
+  transition: box-shadow var(--transition-fast) !important;
+}
+.el-input__wrapper:hover {
+  box-shadow: 0 0 0 1px var(--el-color-primary-light-5) inset !important;
+}
+.el-input__wrapper.is-focus {
+  box-shadow: 0 0 0 1px var(--brand-primary) inset !important;
+}
+.el-select .el-input__wrapper {
+  border-radius: var(--radius-sm) !important;
+}
+
+/* ===== 分页 ===== */
+.el-pagination {
+  --el-pagination-hover-color: var(--brand-primary);
+  --el-pagination-button-color: #606266;
+  --el-pagination-button-bg-color: transparent;
+  --el-pagination-button-disabled-color: #c0c4cc;
+  --el-pagination-button-disabled-bg-color: transparent;
+}
+.el-pagination .el-pager li {
+  border-radius: 6px !important;
+  min-width: 32px;
+  height: 32px;
+  line-height: 32px;
+  font-size: 13px;
+  background: transparent !important;
+  transition: all 0.15s ease;
+}
+.el-pagination .el-pager li:hover {
+  color: var(--brand-primary) !important;
+  background: rgba(229, 32, 46, 0.08) !important;
+}
+.el-pagination .el-pager li.is-active {
+  background: var(--brand-primary) !important;
+  color: #fff !important;
+  border-radius: 6px !important;
+  font-weight: 600;
+  box-shadow: 0 2px 8px rgba(229, 32, 46, 0.35);
+}
+.el-pagination button {
+  border-radius: 6px !important;
+  background: transparent !important;
+  transition: all 0.15s ease;
+}
+.el-pagination button:hover:not(:disabled) {
+  color: var(--brand-primary) !important;
+  background: rgba(229, 32, 46, 0.08) !important;
+}
+
+/* ===== 标签/徽章 ===== */
+.el-tag {
+  border-radius: 6px !important;
+  font-weight: 500;
+}
+
+/* ===== 对话框 ===== */
+.el-dialog {
+  border-radius: var(--radius-lg) !important;
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.18) !important;
+}
+.el-dialog__header {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+  padding: 20px 24px 16px !important;
+}
+.el-dialog__body {
+  padding: 20px 24px !important;
+}
+.el-dialog__footer {
+  border-top: 1px solid rgba(0, 0, 0, 0.06);
+  padding: 16px 24px !important;
+}
+
+/* ===== 通用页面卡片类 ===== */
+.rounded-card {
+  border-radius: var(--card-radius);
+  box-shadow: var(--card-shadow);
+}
+
+/* ===== 顶部路由进度条 ===== */
+.route-progress-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  width: 0;
+  background: linear-gradient(90deg, #E5202E, #ff6a6a, #E5202E);
+  background-size: 200% 100%;
+  box-shadow: 0 0 10px rgba(229, 32, 46, 0.7);
+  z-index: 9999;
+  transition: width 0.15s ease, opacity 0.25s ease;
+  animation: shimmer-bar 1.5s linear infinite;
+}
+@keyframes shimmer-bar {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+/* ===== 自定义滚动条 ===== */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.15);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 0, 0, 0.25);
+}
+
+/* ===== 暗黑模式适配 ===== */
+html.dark body {
+  background-color: #0f0f1e;
+  color: #c9c9d4;
+}
+html.dark .el-main {
+  background: #13132a !important;
+}
+html.dark .el-header {
+  background: rgba(26, 26, 46, 0.95) !important;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.06) !important;
+}
+html.dark .el-card {
+  background: #1d1d36;
+  border: 1px solid rgba(255, 255, 255, 0.06) !important;
+  color: #c9c9d4;
+}
+html.dark .el-card:hover {
+  border-color: rgba(229, 32, 46, 0.2) !important;
+}
+html.dark .el-table {
+  --el-table-header-bg-color: #212140;
+  --el-table-header-text-color: #d8d8e8;
+  --el-table-row-hover-bg-color: #262650;
+  --el-table-bg-color: #1d1d36;
+  --el-table-tr-bg-color: #1d1d36;
+  --el-bg-color: #1d1d36;
+}
+html.dark .el-table--striped .el-table__body tr.el-table__row--striped td.el-table__cell {
+  background: #212145;
+}
+html.dark .clock,
+html.dark .el-breadcrumb__inner {
+  color: #9a9ab0 !important;
+}
+html.dark .ph-title {
+  color: #e8e8f0 !important;
+}
+html.dark .theme-toggle {
+  color: #c9c9d4;
+}
+html.dark ::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.12);
+}
+html.dark ::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.22);
+}
